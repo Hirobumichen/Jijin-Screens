@@ -1,6 +1,16 @@
 # 集锦屏风研究库
 
-[读史料长编](sources.md)　·　[查目录表](catalog.csv)　·　[看增补材料](#增补材料)　·　[下载全库 ZIP](https://github.com/Hirobumichen/Jijin-Screens/archive/refs/heads/main.zip)
+[读史料长编](sources.md)　·　[旧编目录](catalog.csv)　·　[看增补材料](#增补材料)　·　[下载全库 ZIP](https://github.com/Hirobumichen/Jijin-Screens/archive/refs/heads/main.zip)
+
+## 最新版　v0.6
+
+[本次考证与查证记录](v06/README.md)　·　[全库目录（579 条）](v06/catalog.csv)　·　[查阅页源文件](v06/index.html)　·　[下载全库 ZIP](https://github.com/Hirobumichen/Jijin-Screens/archive/refs/heads/main.zip)
+
+一套集锦屏，能只请人写其中一幅吗？张元济的信谈到配齐整套纸，只寄给他一张。谭泽闿的润例另列了集锦屏单写一幅的价钱。两条材料各有出处，可以对读。
+
+本次合并 v0.4 至 v0.6 的九条来源，另收曲阜画屏异录、广告品名、拍卖记录和嵌石分布。解压后双击 `v06/index.html`，可检索目录并导出筛选结果。需用 SQLite 及分表时，在仓库根目录运行 `python -X utf8 v06/rebuild.py output`。下方保留第三辑和第二辑的原始样本及建库说明。
+
+## 研究缘起
 
 汪砢玉在《珊瑚网》里记下了父亲收藏的两架画屏。一架装斗方，一架装团扇，各一百叶。四十多年过去，画幅渐渐发霉、脱落，汪家又请人把它们裱成了册页。
 
@@ -8,7 +18,7 @@
 
 这里辑录了中国、日本和朝鲜半岛有关屏风的文献、馆藏记录和修复资料，尤其关注书画、扇面和书札怎样装在同一架屏风上，以及屏风拆散以后，这些作品又去了哪里。检索时，除了“集锦”，也可以试试“合锦”“贴交”“貼交”“張交”和“百衲”。这些词在各地、各时期的用法有差别。
 
-## 第三辑　用名与装裱
+## 第三辑　用名与装裱（v0.3）
 
 [读考释与六案](v03/README.md)　·　[查阅页源文件](v03/index.html)　·　[增补 SQL](v03/update.sql)
 
