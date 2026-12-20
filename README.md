@@ -2,7 +2,37 @@
 
 [读史料长编](sources.md)　·　[旧编目录](catalog.csv)　·　[看增补材料](#增补材料)　·　[下载全库 ZIP](https://github.com/Hirobumichen/Jijin-Screens/archive/refs/heads/main.zip)
 
-## 最新版　v0.6
+## 最新版　v0.17
+
+[江参两扇与二王屏风](v017/考证.md) · [凝霞阁两册四十幅次](v016/考证.md) · [九篇源流考](v015/README.md) · [下载全库 ZIP](https://github.com/Hirobumichen/Jijin-Screens/archive/refs/heads/main.zip)
+
+从凝霞阁拆下的团扇去了哪里？《丹青三昧》第二、三幅留下了《霅川秋意》和《霅川雪景》的著录。要查这两幅与原屏的关系，可以从[幅次表](v016/幅次.csv)的 S02、S03 读起，再对照[证据核对表](v017/证据核对.csv)前八项和[逐条出处](v017/逐条出处.csv)。
+
+旧版把“英华三昧”连读为一个册名。新版对读《珊瑚网》前卷，认为此处宜分指《六法英华》和《丹青三昧》两册。[六项校订](v016/校订.csv)保留了原编号，便于回查。
+
+| 要查的材料 | 入口 |
+|---|---|
+| 江参两扇、二王屏风与东亚装裱 | [v0.17 说明](v017/README.md) · [25 项证据核对](v017/证据核对.csv) · [补注](v017/补注.csv) |
+| 凝霞阁拆屏改册、册名断句与幅次 | [v0.16 说明](v016/README.md) · [幅次表](v016/幅次.csv) · [校订](v016/校订.csv) |
+| 按原始来源查书目、馆藏和旧录 | [579 条来源目录](v06/catalog.csv) |
+
+解压后可直接打开 `v017/index.html` 阅读正文、筛选并导出附表。另两份查阅页在 `v016` 和 `v015` 目录。全库检索视图 `v_search17` 共 709 项，包括 579 条来源、65 条研究判断、40 个幅次和 25 项证据核对。实物及文献所述对象仍按 96 条登记。
+
+如需 SQLite 文件，可在解压后的仓库根目录执行下行命令。程序依次读取各版 SQL，建库后校验正文、表格、引注和查阅页。
+
+```sh
+python -X utf8 v017/rebuild.py --out screens17.sqlite
+```
+
+## v0.15　源流考
+
+[九篇源流考](v015/README.md) · [专题目录](v015/catalog.csv) · [全库下载](https://github.com/Hirobumichen/Jijin-Screens/archive/refs/heads/main.zip)
+
+一架屏风拆散以后，哪一幅画还能认回原位？新收的九篇札记从宋代宫廷画屏、凝霞阁团扇追到散扇与旧照。礼单、日记、题诗和实物分别编目，另列原文定位与待核问题。
+
+解压后双击 `v015/index.html` 查阅。需要含历次增补的 SQLite 库和分表时，在仓库根目录运行 `python -X utf8 v015/rebuild.py output15`。此前各版的建库程序和统计口径保留。
+
+## v0.6　用名与制作
 
 [本次考证与查证记录](v06/README.md)　·　[全库目录（579 条）](v06/catalog.csv)　·　[查阅页源文件](v06/index.html)　·　[下载全库 ZIP](https://github.com/Hirobumichen/Jijin-Screens/archive/refs/heads/main.zip)
 
